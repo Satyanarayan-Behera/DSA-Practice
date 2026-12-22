@@ -36,10 +36,6 @@ On Windows with MinGW use the same commands in Git Bash or run via your IDE.
 This repo is for personal practice and learning. Feel free to take snippets for study; attribution is appreciated but not required.
 
 ---
-If you'd like, I can also:
-- add a CONTRIBUTORS section,
-- add a sample Makefile or build scripts, or
-- generate a short index of problems with tags — tell me which and I'll implement it.
 
 
 # Author
